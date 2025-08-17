@@ -17,9 +17,7 @@ A simple and responsive weather application built with **HTML, CSS, and JavaScri
 
 ## Deployment
 You can try the live demo here:  
-[Live Weather App](link)
-
-*(Replace the link above with your actual GitHub Pages / Netlify / Vercel deployment link)*
+[Live Weather App](https://weathora-dev.vercel.app/)
 
 ## Screenshots
 
@@ -44,7 +42,7 @@ You can try the live demo here:
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/DevRoh/weather-app.git
+   git clone https://github.com/DevRoh/Responsive-Weather-App
    cd weather-app 
 Open the project in VS Code (or any editor).
 
